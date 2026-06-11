@@ -1,0 +1,24 @@
+# Unreal Engine — generated / local
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# IDE / OS
+.vs/
+.vscode/
+*.xcuserstate
+*.xcuserdatad
+.DS_Store
+Thumbs.db
+
+# Archives (labwork originals — not needed in repo)
+*.rar
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Crash / logs
+*.log
